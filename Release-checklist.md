@@ -15,7 +15,7 @@ $ export PANDOC_VERSION=2.13
 - [ ] Commit the results.
 
   ```console
-  $ git add -u
+  $ git add {alpine,ubuntu}/freeze/pandoc-$PANDOC_VERSION.project.freeze
   $ git commit -m "Create release=$PANDOC_VERSION"
   $ gh pr create --fill --draft
   ```
