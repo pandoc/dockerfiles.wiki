@@ -35,7 +35,7 @@ $ export PANDOC_VERSION=2.13
   $ git push --force
   ```
 
-- After merging and once CI finished, run:
+- [ ] After merging and once CI finished, run:
 
   ```console
   $ make push-as-latest
