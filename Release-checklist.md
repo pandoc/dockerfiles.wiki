@@ -35,6 +35,8 @@ $ export PANDOC_VERSION=2.13
   $ git push --force
   ```
 
+- [ ] Update the README with the latest version info (this should be automated or the readme reworded so it isn't necessary to manually intervene)
+
 - [ ] After merging and once CI finished, run:
 
   ```console
